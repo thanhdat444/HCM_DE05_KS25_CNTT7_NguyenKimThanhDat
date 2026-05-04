@@ -51,7 +51,7 @@ CHANGE nation Khu_Vuc VARCHAR(100) NOT NULL;
 DROP TABLE Match_Statistic;
 DROP TABLE `Match`;
 
-INSERT INTO Team(team_name,Khu_Vuc,C,yearOfEstablishment)
+INSERT INTO Team(team_name,Khu_Vuc,owner,yearOfEstablishment)
 VALUES
 ('Team A' , 'Hàn Quốc' , 'A' , '1999'),
 ('Team B' , 'Nhật Bản' , 'B' , '1990'),
